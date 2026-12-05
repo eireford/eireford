@@ -1,0 +1,19 @@
+### Eire Ford
+
+AI, data and identity engineer for teams handling sensitive data · Vancouver, WA
+
+I build backend services, data pipelines, identity and access, and test automation for systems that hold sensitive
+data, such as student records under FERPA and health and financial records under HIPAA, SOX and PCI. Through my
+practice, [We Do Compute](https://wedocompute.com), I help teams put AI into real systems without exposing that data.
+
+**Start here**
+
+- [**lesspane**](https://github.com/eireford/lesspane): an instant-quote and booking app I built for a
+  window-cleaning business. [lesspane.com](https://lesspane.com) is a demo of it, shown with the client's permission.
+  SvelteKit and TypeScript on Cloud Run, with a Gemini assistant that prices and books through tested tools.
+- [**ai-evals**](https://github.com/eireford/ai-evals): open-source evals for the AI assistants on my three sites.
+  Repeated runs with statistical pass rules, a judge model calibrated against human labels, and a pricing oracle.
+- [**tservice**](https://github.com/eireford/tservice): Spring Boot 3, gRPC and R2DBC on Postgres.
+
+**Elsewhere:** [résumé](https://eireford.com) · [We Do Compute](https://wedocompute.com) ·
+[LinkedIn](https://www.linkedin.com/in/eireford)
