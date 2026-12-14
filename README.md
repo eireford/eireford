@@ -10,7 +10,7 @@ practice, [We Do Compute](https://wedocompute.com), I help teams put AI into rea
 
 - [**lesspane**](https://github.com/eireford/lesspane): an instant-quote and booking app I built for a
   window-cleaning business. [lesspane.com](https://lesspane.com) is a demo of it, shown with the client's permission.
-  SvelteKit and TypeScript on Cloud Run, with a Gemini assistant that prices and books through tested tools.
+  Built with Claude Code: SvelteKit and TypeScript on Cloud Run, with a Gemini assistant that prices and books through tested tools.
 - [**ai-evals**](https://github.com/eireford/ai-evals): open-source evals for the AI assistants on my three sites.
   Repeated runs with statistical pass rules, a judge model calibrated against human labels, and a pricing oracle.
 - [**tservice**](https://github.com/eireford/tservice): Spring Boot 3, gRPC and R2DBC on Postgres.
