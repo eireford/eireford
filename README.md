@@ -1,6 +1,6 @@
 ### Eire Ford
 
-AI, data and identity engineer for teams handling sensitive data · Vancouver, WA
+AI engineer and forward deployed engineer for teams handling sensitive data · Vancouver, WA
 
 I build backend services, data pipelines, identity and access, and test automation for systems that hold sensitive
 data, such as student records under FERPA and health and financial records under HIPAA, SOX and PCI. Through my
@@ -8,6 +8,9 @@ practice, [We Do Compute](https://wedocompute.com), I help teams put AI into rea
 
 **Start here**
 
+- [**guarded-agent**](https://github.com/eireford/guarded-agent): a small open-source pattern for Claude agents:
+  tools at three trust levels, an approval queue, and a prompt-injection test that runs against the real model. It is
+  the safety design of my [AI operations assistant](https://wedocompute.com/demos/operations), which has a live demo.
 - [**lesspane**](https://github.com/eireford/lesspane): an instant-quote and booking app I built for a
   window-cleaning business. [lesspane.com](https://lesspane.com) is a demo of it, shown with the client's permission.
   Built with Claude Code: SvelteKit and TypeScript on Cloud Run, with a Gemini assistant that prices and books through tested tools.
