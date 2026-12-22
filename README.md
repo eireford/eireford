@@ -16,6 +16,8 @@ practice, [We Do Compute](https://wedocompute.com), I help teams put AI into rea
   Built with Claude Code: SvelteKit and TypeScript on Cloud Run, with a Gemini assistant that prices and books through tested tools.
 - [**ai-evals**](https://github.com/eireford/ai-evals): open-source evals for the AI assistants on my three sites.
   Repeated runs with statistical pass rules, a judge model calibrated against human labels, and a pricing oracle.
+- [**Vancouver, Washington, in public data**](https://vancouver-data-647181954129.us-west1.run.app): my city drawn from its own public records, collected
+  and checked with an AI coding agent under my rules. [How I made it](https://vancouver-data-647181954129.us-west1.run.app/how.html).
 - [**tservice**](https://github.com/eireford/tservice): Spring Boot 3, gRPC and R2DBC on Postgres.
 
 **Elsewhere:** [résumé](https://eireford.com) · [We Do Compute](https://wedocompute.com) ·
